@@ -1,0 +1,10 @@
+{
+  "id": 189453564,
+  "created_at": "2026-12-05T18:39:26.000Z",
+  "repository_selection": "selected",
+  "permissions": {
+    "metadata": "read",
+    "statuses": "write"
+  },
+  "repositories": ["ballistics-r", "ajokela.r-universe.dev"]
+}
